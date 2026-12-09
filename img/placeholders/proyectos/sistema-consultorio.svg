@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Placeholder: Sistema Consultorio Médico. Reemplazar por captura real (cuadrada) -->
+  <rect width="640" height="640" fill="#ffffff"/>
+  <rect width="150" height="640" fill="#e5eadb"/>
+  <rect x="24" y="32" width="100" height="16" rx="8" fill="#121411"/>
+  <rect x="16" y="90" width="118" height="36" rx="10" fill="#6b1f2d"/>
+  <rect x="28" y="152" width="86" height="12" rx="6" fill="#a9ae9f"/><rect x="28" y="192" width="72" height="12" rx="6" fill="#a9ae9f"/><rect x="28" y="232" width="94" height="12" rx="6" fill="#a9ae9f"/>
+  <rect x="184" y="36" width="220" height="22" rx="8" fill="#121411"/>
+  <rect x="184" y="90" width="130" height="80" rx="14" fill="#f4f7ec" stroke="#cfd6c3" stroke-dasharray="6 5"/><rect x="200" y="108" width="60" height="10" rx="5" fill="#a9ae9f"/><rect x="200" y="132" width="80" height="20" rx="6" fill="#121411"/>
+  <rect x="330" y="90" width="130" height="80" rx="14" fill="#f4f7ec" stroke="#cfd6c3" stroke-dasharray="6 5"/><rect x="346" y="108" width="60" height="10" rx="5" fill="#a9ae9f"/><rect x="346" y="132" width="50" height="20" rx="6" fill="#121411"/>
+  <rect x="476" y="90" width="130" height="80" rx="14" fill="#f4f7ec" stroke="#cfd6c3" stroke-dasharray="6 5"/><rect x="492" y="108" width="60" height="10" rx="5" fill="#a9ae9f"/><rect x="492" y="132" width="70" height="20" rx="6" fill="#6b1f2d"/>
+  <g fill="#cfd6c3"><rect x="184" y="210" width="422" height="2"/></g>
+  <g>
+    <rect x="184" y="236" width="150" height="12" rx="6" fill="#5d6254"/><rect x="380" y="236" width="90" height="12" rx="6" fill="#a9ae9f"/><rect x="520" y="230" width="86" height="24" rx="12" fill="#e5eadb"/>
+    <rect x="184" y="292" width="120" height="12" rx="6" fill="#5d6254"/><rect x="380" y="292" width="110" height="12" rx="6" fill="#a9ae9f"/><rect x="520" y="286" width="86" height="24" rx="12" fill="#e5eadb"/>
+    <rect x="184" y="348" width="170" height="12" rx="6" fill="#5d6254"/><rect x="380" y="348" width="80" height="12" rx="6" fill="#a9ae9f"/><rect x="520" y="342" width="86" height="24" rx="12" fill="#6b1f2d"/>
+    <rect x="184" y="404" width="140" height="12" rx="6" fill="#5d6254"/><rect x="380" y="404" width="100" height="12" rx="6" fill="#a9ae9f"/><rect x="520" y="398" width="86" height="24" rx="12" fill="#e5eadb"/>
+    <rect x="184" y="460" width="110" height="12" rx="6" fill="#5d6254"/><rect x="380" y="460" width="90" height="12" rx="6" fill="#a9ae9f"/><rect x="520" y="454" width="86" height="24" rx="12" fill="#e5eadb"/>
+  </g>
+  <g stroke="#cfd6c3" stroke-dasharray="6 5"><line x1="184" y1="270" x2="606" y2="270"/><line x1="184" y1="326" x2="606" y2="326"/><line x1="184" y1="382" x2="606" y2="382"/><line x1="184" y1="438" x2="606" y2="438"/></g>
+</svg>
