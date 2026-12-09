@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <!-- Placeholder del hero: reemplazar por una captura real de un sistema (4:3) -->
+  <rect width="1200" height="900" fill="#1a1d17"/>
+  <!-- barra superior -->
+  <rect width="1200" height="72" fill="#121411"/>
+  <circle cx="44" cy="36" r="8" fill="#5fb37c"/>
+  <rect x="64" y="28" width="150" height="16" rx="8" fill="#3a4034"/>
+  <rect x="960" y="24" width="96" height="24" rx="12" fill="#2a2f26"/>
+  <rect x="1068" y="24" width="96" height="24" rx="12" fill="#6b1f2d"/>
+  <!-- lateral -->
+  <rect x="0" y="72" width="230" height="828" fill="#161913"/>
+  <rect x="24" y="108" width="182" height="40" rx="10" fill="#2a2f26"/>
+  <rect x="44" y="122" width="96" height="12" rx="6" fill="#e9b9c1"/>
+  <rect x="44" y="178" width="120" height="12" rx="6" fill="#4a5143"/>
+  <rect x="44" y="226" width="88" height="12" rx="6" fill="#4a5143"/>
+  <rect x="44" y="274" width="132" height="12" rx="6" fill="#4a5143"/>
+  <rect x="44" y="322" width="76" height="12" rx="6" fill="#4a5143"/>
+  <!-- indicadores -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <rect x="262" y="104" width="292" height="150" rx="18" fill="#22261e"/>
+    <rect x="290" y="132" width="110" height="12" rx="6" fill="#5d6254"/>
+    <text x="290" y="212" font-size="52" fill="#f4f7ec">$482K</text>
+    <rect x="290" y="228" width="70" height="10" rx="5" fill="#5fb37c"/>
+    <rect x="578" y="104" width="292" height="150" rx="18" fill="#22261e"/>
+    <rect x="606" y="132" width="80" height="12" rx="6" fill="#5d6254"/>
+    <text x="606" y="212" font-size="52" fill="#f4f7ec">1,284</text>
+    <rect x="606" y="228" width="58" height="10" rx="5" fill="#5fb37c"/>
+    <rect x="894" y="104" width="274" height="150" rx="18" fill="#6b1f2d"/>
+    <rect x="922" y="132" width="90" height="12" rx="6" fill="#c98a96"/>
+    <text x="922" y="212" font-size="52" fill="#f6ecee">0</text>
+    <rect x="922" y="228" width="80" height="10" rx="5" fill="#c98a96"/>
+  </g>
+  <!-- gráfico -->
+  <rect x="262" y="278" width="906" height="330" rx="18" fill="#22261e"/>
+  <g stroke="#2e3429" stroke-width="2">
+    <line x1="290" y1="360" x2="1140" y2="360"/>
+    <line x1="290" y1="440" x2="1140" y2="440"/>
+    <line x1="290" y1="520" x2="1140" y2="520"/>
+  </g>
+  <path d="M290 560 L360 540 L430 548 L500 500 L570 508 L640 462 L710 476 L780 420 L850 440 L920 390 L990 404 L1060 352 L1140 330 L1140 590 L290 590 Z" fill="#6b1f2d" opacity=".35"/>
+  <path d="M290 560 L360 540 L430 548 L500 500 L570 508 L640 462 L710 476 L780 420 L850 440 L920 390 L990 404 L1060 352 L1140 330" fill="none" stroke="#e9b9c1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1140" cy="330" r="10" fill="#f4f7ec"/>
+  <!-- tabla -->
+  <rect x="262" y="632" width="906" height="236" rx="18" fill="#22261e"/>
+  <g fill="#3a4034">
+    <rect x="290" y="664" width="160" height="12" rx="6" fill="#5d6254"/>
+    <rect x="560" y="664" width="110" height="12" rx="6" fill="#5d6254"/>
+    <rect x="800" y="664" width="90" height="12" rx="6" fill="#5d6254"/>
+    <rect x="290" y="712" width="200" height="14" rx="7"/>
+    <rect x="560" y="712" width="140" height="14" rx="7"/>
+    <rect x="800" y="708" width="96" height="22" rx="11" fill="#2f5a3e"/>
+    <rect x="290" y="760" width="170" height="14" rx="7"/>
+    <rect x="560" y="760" width="160" height="14" rx="7"/>
+    <rect x="800" y="756" width="96" height="22" rx="11" fill="#2f5a3e"/>
+    <rect x="290" y="808" width="220" height="14" rx="7"/>
+    <rect x="560" y="808" width="120" height="14" rx="7"/>
+    <rect x="800" y="804" width="96" height="22" rx="11" fill="#6b1f2d"/>
+  </g>
+</svg>

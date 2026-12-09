@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <!-- Placeholder: Asistente Virtual de Inmunología Clínica. Reemplazar por captura real (cuadrada) -->
+  <rect width="640" height="640" fill="#121411"/>
+  <rect x="0" y="0" width="640" height="64" fill="#1a1d17"/>
+  <circle cx="40" cy="32" r="7" fill="#6cc18f"/><rect x="58" y="24" width="160" height="16" rx="8" fill="#3a4034"/>
+  <rect x="300" y="110" width="300" height="56" rx="22" fill="#6b1f2d"/><rect x="324" y="132" width="220" height="12" rx="6" fill="#f0c7ce"/>
+  <rect x="40" y="196" width="400" height="120" rx="22" fill="#22261e"/>
+  <rect x="64" y="222" width="320" height="12" rx="6" fill="#c9d3b4"/><rect x="64" y="248" width="350" height="12" rx="6" fill="#5d6254"/><rect x="64" y="274" width="240" height="12" rx="6" fill="#5d6254"/>
+  <rect x="380" y="346" width="220" height="56" rx="22" fill="#6b1f2d"/><rect x="404" y="368" width="150" height="12" rx="6" fill="#f0c7ce"/>
+  <rect x="40" y="432" width="360" height="94" rx="22" fill="#22261e"/>
+  <rect x="64" y="458" width="290" height="12" rx="6" fill="#c9d3b4"/><rect x="64" y="484" width="200" height="12" rx="6" fill="#5d6254"/>
+  <rect x="32" y="566" width="520" height="44" rx="22" fill="#22261e"/><circle cx="586" cy="588" r="22" fill="#6b1f2d"/>
+</svg>
